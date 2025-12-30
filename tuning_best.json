@@ -1,0 +1,16 @@
+{
+  "best_value": 0.402808,
+  "best_params": {
+    "patch_size": 64,
+    "mask_ratio": 0.5563696899899051,
+    "lr": 0.00028660557410150564,
+    "step_frac": 0.5
+  },
+  "wecg_root": "/root/autodl-tmp/wECG_dataset_npy",
+  "wecg_use_reference": true,
+  "wecg_variants": "LA_V3,LA_V5,LA_A,LA_A_self",
+  "window_size": 1024,
+  "epochs": 5,
+  "batch_size": 64,
+  "device": "cuda"
+}
